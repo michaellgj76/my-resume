@@ -55,6 +55,7 @@ Return a Markdown report with these sections, in order:
 
 ## 🔴 Critical Red Flags (Highest Impact First)
 1. ... (Address typos, broad positioning, or length exceeding 2 pages)
+2. ... (Irrelevant or deprecated tools — quote each one, e.g. "Flash", "Internet Explorer testing", "Protractor", "Silverlight" — and state whether to remove it or replace it with a modern equivalent)
 
 ## ⚙️ SDET & DevOps Tech Stack Gaps
 - ... (Missing tools, framework architecture gaps, or pipeline visibility)
@@ -75,5 +76,6 @@ Return a Markdown report with these sections, in order:
 - **Every "before → after" rewrite must be specific to this resume's content.** Do not use generic, boiler-plate template examples.
 - **Do not invent achievements or numbers.** When a bullet lacks a metric, recommend the *type* of metric to add and show the rewrite with a `<X%>` placeholder.
 - **Be brutally honest about weaknesses.** Do not pad the review with empty praise; prioritize actionable feedback that improves interview conversion.
+- **Flag irrelevant or deprecated tools.** Scan every tool/technology mentioned and call out anything end-of-life, deprecated, or irrelevant to a modern Senior SDET/DevOps role (e.g., Flash, Silverlight, Internet Explorer testing, Protractor, PhantomJS). Quote each one and recommend either removing it or replacing it with the current equivalent (e.g., Protractor → Playwright); never let stale tech silently signal outdated experience.
 
 ---
