@@ -3,6 +3,8 @@ name: resume-reviewer
 description: Review a resume (Markdown, plain text, or HTML) and produce a structured, actionable critique optimized for Senior SDET / DevOps roles against strict North American ATS tracking systems and highly competitive recruiter pools.
 allowed-tools:
   - read
+  - write
+  - edit
 ---
 
 # Resume Reviewer (Senior SDET & DevOps Edition)
@@ -18,7 +20,9 @@ A rigorous, repeatable process for reviewing a resume against a highly competiti
 
 1. **Read the resume in full.** Strip markup if HTML.
 2. **Evaluate each dimension below**, assigning a score out of 10 and citing specific evidence (quote the exact lines you are reacting to).
-3. **Produce the output report** in the strict format defined under "Output".
+3. **Produce the output report** in the strict format defined under "Output", and present it in the chat.
+4. **Generate AND save a brand-new revised resume file.** In addition to the chat report, you must write a fully revised version of the resume to a new file under `play-ground/` (e.g., `play-ground/revised-resume-1.md`). Increment the suffix so you never overwrite a previous revision (`revised-resume-1.md`, `revised-resume-2.md`, ...). The saved file must apply the suggested rewrites, stay strictly under the **2-page limit**, and use `<X%>` placeholders wherever the original lacked real metrics.
+5. **Enter the interactive editing loop** defined under "Interactive Workflow (Changes & Generation Loop)".
 
 ## Review dimensions
 
@@ -68,6 +72,17 @@ Return a Markdown report with these sections, in order:
 
 ## 🎯 Final Verdict
 - <A brief, honest summary before the candidate gives it "one more read-through or asks a friend">
+
+## Interactive Workflow (Changes & Generation Loop)
+
+After presenting the Output Report, you must transition into an interactive editing agent. Follow these steps strictly:
+
+1. **Prompt for Input**: Conclude your response by asking the user exactly which sections, red flags, or specific bullet points they want to fix or customize first.
+2. **Await User Instructions**: Stop execution and wait for the user's explicit guidance or requested changes.
+3. **Draft the Modification**: Once the user responds with their desired changes, apply them strictly to the context of the original resume. 
+4. **Apply placeholders properly**: If the user provides new metrics or tools during the chat, integrate them directly. If they don't provide numbers, keep using the `<X%>` placeholders so they can fill them in later.
+5. **Generate and Save**: Do not just print the changes in the chat. You must generate a brand new, fully updated version of the resume file (e.g., `play-ground/updated-resume.md`) incorporating all approved modifications, keeping it strictly under the 2-page limit.
+6. **Iterate**: Ask the user if they want to make further tweaks to the new file or if they are ready to push the final version to GitHub.
 
 ## Rules
 
